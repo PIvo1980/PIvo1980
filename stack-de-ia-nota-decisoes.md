@@ -72,10 +72,9 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 
 **Samsung RV411: fora do plano atual (registro apenas)**
 - Intel Core i7-M640 (cerca de 2010), 8 GB de RAM, SSD SATA de 500 GB com Windows 10 modificado e HD mecânico de arquivos.
-- Windows 10 sem suporte desde outubro de 2025: boa razão para migrar para o Linux Mint.
+- Windows 10 sem suporte desde outubro de 2025: se a RV411 voltar a ser usada, evite dados sensíveis nela.
 - Modelos locais provavelmente inviáveis.
 - Bateria não carrega (causa não confirmada): usar sempre na tomada e manter o trabalho no Git.
-- Antes de instalar o Mint: backup completo e teste em modo "live" por pen drive.
 
 ## 7. Regras de segurança e custo (para o arquivo de regras comuns)
 
