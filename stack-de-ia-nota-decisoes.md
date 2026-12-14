@@ -22,8 +22,8 @@ Combinar três assinaturas de IA (mais IAs gratuitas relevantes, se houver) para
 | D3 | **Nome adotado: "Stack de IAs"** | Termo usado pela comunidade, facilita pesquisas. Em documentos formais: "sistema de IAs (stack)" |
 | D4 | **Comunicação entre as IAs por arquivos** na mesma pasta de trabalho (com Git) | Elimina o copia-e-cola sem precisar de orquestrador |
 | D5 | **Custo zero**: usar só as assinaturas atuais; nunca configurar chaves de API pagas por token | Regra do projeto |
-| D6 | **Começar só no Nitro (Windows 11)**; RV411 entra depois | Evita complexidade de sincronizar duas máquinas no início |
-| D7 | **Sincronização futura entre máquinas via Git** (repositório privado) | Gratuito e com histórico. Obsidian Sync (pago) fora |
+| D6 | **Usar só o Nitro V15 com Windows 11**; sem segunda máquina e sem Linux Mint (RV411 fora do plano atual) | Decisão do usuário em 14/12/2026; evita complexidade |
+| D7 | **Git (repositório privado) para histórico e cópia de segurança**; Obsidian Sync (pago) fora | Gratuito e com histórico |
 | D8 | **Orquestrador/chat único fica para a etapa 3**, só se ainda fizer falta | Depende de desenvolvimento e traz risco de segurança |
 | D9 | O prompt do OPENBOT é **material de referência** do projeto, não regra de conduta de quem me auxilia | Esclarecimento do usuário |
 
@@ -34,7 +34,7 @@ Combinar três assinaturas de IA (mais IAs gratuitas relevantes, se houver) para
 3. **Agentes**: Claude Code, Codex e Gemini. Papéis sugeridos (não testados): Claude Code projeta e programa; Codex revisa e testa; Gemini opina e finaliza.
 4. **Pasta de trabalho compartilhada** com Git (histórico e desfazer).
 5. **Memória**: Obsidian (notas, decisões, pendências), com uma pasta privada fora do alcance das IAs.
-6. **Futuro (tracejado)**: RV411 com Linux Mint e orquestrador/interface única.
+6. **Futuro (tracejado)**: orquestrador/interface única (etapa 3), só se ainda fizer falta.
 
 Diagrama publicado: https://claude.ai/artifact/F33K6p1mKFKEPf5MrF7KZc (privado). Arquivo no repositório: `stack-de-ia.html`.
 
@@ -70,7 +70,7 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 - GPU NVIDIA com 6 GB de memória de vídeo (modelo não informado). Permite só modelos locais pequenos.
 - SSD NVMe de 512 GB (sistema, Windows 11) e SSD NVMe de 1 TB (só arquivos; bom lugar para os projetos, desde que haja cópia de segurança).
 
-**Samsung RV411, máquina secundária (futuro)**
+**Samsung RV411: fora do plano atual (registro apenas)**
 - Intel Core i7-M640 (cerca de 2010), 8 GB de RAM, SSD SATA de 500 GB com Windows 10 modificado e HD mecânico de arquivos.
 - Windows 10 sem suporte desde outubro de 2025: boa razão para migrar para o Linux Mint.
 - Modelos locais provavelmente inviáveis.
@@ -96,7 +96,7 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 - [ ] Testar o ditado do Windows (Win + H) com as ferramentas.
 - [ ] Testar o fluxo com uma tarefa pequena passando pelas três IAs.
 - [ ] Informar o modelo exato da GPU do Nitro (`nvidia-smi`), se quiser testar modelos locais.
-- [ ] Informar o conteúdo e a capacidade do HD da RV411 e fazer o backup antes do Linux Mint.
+- [ ] Instalar o Obsidian no Nitro (Windows 11). O usuário pretende usar o Winget no próprio computador; pacote provável `Obsidian.Obsidian`, a conferir com `winget search obsidian`.
 - [ ] Decidir, depois, sobre interface única: Open WebUI (chat privado com modelos locais) ou orquestrador próprio.
 - [ ] Rever a pesquisa por "Maestri" (somente macOS, pago, descartado) e alternativas "Maestro" se a etapa 3 vier.
 
