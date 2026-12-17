@@ -25,18 +25,19 @@ Combinar três assinaturas de IA (mais IAs gratuitas relevantes, se houver) para
 | D6 | **Duas configurações, cada uma para o seu computador**: Opção 1 = Nitro V15 com Windows 11; Opção 2 = Samsung RV411 com Linux Mint (nunca Linux Mint no Nitro) | Decisão do usuário em 17/12/2026; cada máquina com o sistema compatível |
 | D7 | **Git (repositório privado) para histórico e cópia de segurança**; Obsidian Sync (pago) fora | Gratuito e com histórico |
 | D10 | **As três IAs não têm funções fixas**: cada uma atua em plenitude, e o usuário escolhe a cada tarefa quem lidera e quem confere | Decisão do usuário em 17/12/2026; substitui os papéis sugeridos antes |
+| D11 | **Foco agora na Opção 1 (Nitro V15, Windows 11)**; a versão para a RV411 (Opção 2) fica para depois | Decisão do usuário em 17/12/2026 |
+| D12 | **O orquestrador aparece na camada 1 (interface de interação), tracejado, como etapa futura**: é ele que transformaria a interface em um chat único | Decisão do usuário em 17/12/2026 |
+| D13 | **As "regras comuns" são um texto fixo salvo em arquivos que cada IA lê ao começar** (nomes prováveis: CLAUDE.md, AGENTS.md, GEMINI.md; a confirmar na documentação de cada ferramenta) | Esclarecido na chamada de voz de 17/12/2026 |
 | D8 | **Orquestrador/chat único fica para a etapa 3**, só se ainda fizer falta | Depende de desenvolvimento e traz risco de segurança |
 | D9 | O prompt do OPENBOT é **material de referência** do projeto, não regra de conduta de quem me auxilia | Esclarecimento do usuário |
 
 ## 3. Arquitetura (camadas)
 
-1. **Interface de interação**: o usuário pede e aprova por texto ou voz. Hoje, o terminal ou app de cada IA. Voz: ditado do Windows 11 (Win + H), a testar.
-2. **Regras comuns**: um arquivo de instruções lido pelas três IAs (custo zero, avais, segurança).
+1. **Interface de interação**: o usuário pede e aprova por texto ou voz. Hoje, o terminal ou app de cada IA (VS Code como mesa única, a avaliar). Voz: ditado do Windows 11 (Win + H), a testar. A etapa futura (tracejada, nesta camada) é o orquestrador, que a transformaria em um chat único com anexos, voz e resposta falada.
+2. **Regras comuns**: um texto comum, salvo como arquivo que cada IA lê ao começar (custo zero, avais, segurança).
 3. **Agentes**: Claude Code, Codex e Gemini, **sem funções fixas**. Cada um atua em plenitude; o usuário escolhe, a cada tarefa, quem lidera e quem confere.
 4. **Pasta de trabalho compartilhada** com Git (histórico e desfazer).
 5. **Memória**: Obsidian (notas, decisões, pendências), com uma pasta privada fora do alcance das IAs.
-6. **Futuro (tracejado)**: orquestrador/interface única (etapa 3), só se ainda fizer falta.
-
 A arquitetura é a mesma nas duas opções. Muda o computador: Opção 1, Nitro V15 (Windows 11, ditado Win + H a testar, modelos locais pequenos possíveis); Opção 2, RV411 (Linux Mint, interface por terminal, voz a verificar, sem modelos locais).
 
 Diagrama publicado: https://claude.ai/artifact/F33K6p1mKFKEPf5MrF7KZc (privado). Arquivo no repositório: `stack-de-ia.html`.
@@ -103,6 +104,7 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 - [ ] Definir se as duas opções serão independentes ou sincronizadas pelo Git.
 - [ ] Confirmar se os termos dos planos permitem login em dois computadores e lembrar que a cota é a mesma.
 - [ ] Informar o modelo exato da GPU do Nitro (`nvidia-smi`), se quiser testar modelos locais.
+- [ ] Avaliar o VS Code como mesa única (as três IAs lado a lado, anexos na pasta). A resposta falada segue como lacuna até a etapa 3.
 - [ ] Instalar o Obsidian no Nitro (Windows 11). O usuário pretende usar o Winget no próprio computador; pacote provável `Obsidian.Obsidian`, a conferir com `winget search obsidian`.
 - [ ] Decidir, depois, sobre interface única: Open WebUI (chat privado com modelos locais) ou orquestrador próprio.
 - [ ] Rever a pesquisa por "Maestri" (somente macOS, pago, descartado) e alternativas "Maestro" se a etapa 3 vier.
