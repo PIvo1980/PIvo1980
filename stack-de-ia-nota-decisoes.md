@@ -38,6 +38,7 @@ Combinar três assinaturas de IA (mais IAs gratuitas relevantes, se houver) para
 3. **Agentes**: Claude Code, Codex e Gemini, **sem funções fixas**. Cada um atua em plenitude; o usuário escolhe, a cada tarefa, quem lidera e quem confere.
 4. **Pasta de trabalho compartilhada** com Git (histórico e desfazer).
 5. **Memória**: Obsidian (notas, decisões, pendências), com uma pasta privada fora do alcance das IAs.
+
 A arquitetura é a mesma nas duas opções. Muda o computador: Opção 1, Nitro V15 (Windows 11, ditado Win + H a testar, modelos locais pequenos possíveis); Opção 2, RV411 (Linux Mint, interface por terminal, voz a verificar, sem modelos locais).
 
 Diagrama publicado: https://claude.ai/artifact/F33K6p1mKFKEPf5MrF7KZc (privado). Arquivo no repositório: `stack-de-ia.html`.
