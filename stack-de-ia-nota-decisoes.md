@@ -108,13 +108,44 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 - [ ] Avaliar o VS Code como mesa única (as três IAs lado a lado, anexos na pasta). A resposta falada segue como lacuna até a etapa 3.
 - [ ] Instalar o Obsidian no Nitro (Windows 11). O usuário pretende usar o Winget no próprio computador; pacote provável `Obsidian.Obsidian`, a conferir com `winget search obsidian`.
 - [ ] Decidir, depois, sobre interface única: Open WebUI (chat privado com modelos locais) ou orquestrador próprio.
-- [ ] Rever a pesquisa por "Maestri" (somente macOS, pago, descartado) e alternativas "Maestro" se a etapa 3 vier.
+- [ ] Maestri já baixado no Nitro (site oficial): informar se foi Setup ou Portable e conferir editor "Evercraft Labs" (Configurações > Aplicativos), assinatura digital e verificação do Windows Defender.
+- [ ] Decidir o caminho: A (testar orquestrador pronto, começando por Orca e Maestri) ou B (criar o próprio, com camada de voz).
+- [ ] Testar Orca e Maestri em pasta sem dados sensíveis, com aprovação manual (ver seção 9).
+- [ ] Decidir se libera `antigravity.google` para ler os planos do Antigravity; Hermes Agent: repositório ainda não lido.
+- [ ] Acesso do Claude ao Nitro: o usuário instalou o app desktop; falta compartilhar uma pasta de teste em Configurações > Claude Code > Remote Control (a lista de pastas ainda veio vazia).
 
-## 9. Opções de interface única pesquisadas
+## 9. Orquestradores e interfaces pesquisados (17/12/2026)
 
-- **Open WebUI**: gratuito e instalado por você, com anexos, voz e ferramentas; conecta-se a modelos locais ou APIs, **não às assinaturas**.
-- **Claude Desktop com servidor de arquivos (MCP)**: chat com acesso a pastas liberadas; só o Claude; voz não confirmada.
-- **Maestri**: aplicativo só para macOS, pago. Descartado.
+Critérios: chat, voz de entrada e saída, anexos, ações em arquivos, login pelas assinaturas (sem chave de API), Windows, custo zero. Tudo vem de páginas e repositórios de terceiros; **nada foi instalado ou testado por mim**. São projetos jovens e mudam rápido.
+
+| Opção | Licença / custo | Windows | Agentes | Voz | Observações |
+|---|---|---|---|---|---|
+| **Orca** (stablyai/orca) | MIT, grátis | Sim, `.exe` assinado | Claude Code, Codex, Antigravity, OpenCode; Gemini CLI não citado | Ditado sim; fala não encontrada | Mais completo entre os abertos; coordenador e trabalhadores; telemetria com opção de sair |
+| **Maestri** (Evercraft Labs) | Fechado; grátis (1 espaço) ou Pro R$ 95 único | **Sim**, Windows 11 x64 (v0.35.0) | Claude Code, Codex, OpenCode; política cita Gemini CLI | Não encontrada | Tela de terminais ligados; chat com anexos e prints; "Usar computador" deve ficar desligado; já baixado no Nitro |
+| Agent Orchestrator | Apache-2.0 | Sim (winget) | Claude Code, Codex, Gemini CLI | Não | Foco em GitHub/PR; telemetria com opção de sair |
+| Threadlines | MIT | Sim | Claude Code, Codex, Antigravity e outros | Não | Telemetria ligada por padrão; 63 estrelas |
+| YzPzCode | Apache-2.0 | Sim | Claude Code, Codex, Antigravity CLI | Só fala local | Experimental; 20 estrelas |
+| Desktop CC GUI | MIT | Sim, instalador assinado | Claude Code, Codex, Antigravity CLI | Não | Evitar o modo "Bypass all" |
+| AionUi | Apache-2.0 | Instaladores no site deles | Claude Code, Codex, Gemini CLI | Não encontrada | Versão visível antiga; agente interno pede chave de API |
+| OpenCode | MIT | Sim | Agente próprio | Não | Só o login ChatGPT Plus é oficial; login Claude Pro proibido; Google só por plugins com relatos de bloqueio |
+| Hermes Agent | MIT | WSL2 recomendado | Modelos via API/OpenRouter | Sim | Sem login por assinatura; repositório não lido |
+
+Descartados ou fora do foco: RSCode (sem IA), Zed (login não verificado), Muse Code (proprietário), Roo Code (arquivado, segundo relatos), Antigravity (Google, fechado; página de planos não lida), Vibe Kanban, Open WebUI (modelos locais ou APIs, **não as assinaturas**), Claude Desktop com servidor de arquivos MCP (só o Claude).
+
+### Maestri no Windows (correção)
+
+Afirmações anteriores de "somente macOS, descartado" estavam desatualizadas: o site oficial oferece versão para Windows 11 x64, com instalador (Setup) e portátil. O domínio de download (`cdn.maestri.dev`) não teve a titularidade verificada. A política de privacidade diz que não há telemetria, salvo ativação de licença e notificações opcionais. Os agentes rodam como processos normais de terminal, sem chave de API. Relatos antigos no Mac citam perda de sessões e problemas de teclado.
+
+### Conclusão provisória
+
+Nenhum candidato confirma, ao mesmo tempo, voz de entrada e saída e Gemini CLI. Orca (aberto, auditável, ditado) e Maestri (interface polida, grátis) são os mais práticos para testar primeiro.
+
+### Regras de teste de qualquer ferramenta nova
+
+- Usar só pasta sem dados sensíveis, com aprovação manual de cada ação.
+- Nenhuma chave de API; login só pelas assinaturas, pelas CLIs oficiais.
+- Desativar nuvem, celular, acesso remoto, telemetria, tarefas agendadas e "usar computador".
+- Instalar somente da fonte oficial, conferindo editor e assinatura; nunca usar "Bypass all" ou YOLO.
 
 ## 10. Fontes consultadas
 
@@ -124,3 +155,6 @@ Texto fornecido pelo próprio Gemini (a verificar): login Google (OAuth), sem ch
 - Gemini Code Assist, cotas: https://developers.google.com/gemini-code-assist/resources/quotas
 - Open WebUI, voz: https://docs.openwebui.com/features/voice/
 - Maestri: https://www.producthunt.com/products/maestri
+- Orca: https://github.com/stablyai/orca
+- Maestri (Windows, histórico, privacidade, licença, termos): https://www.themaestri.app/pt-br/windows
+- Agent Orchestrator, Threadlines, YzPzCode, Desktop CC GUI, AionUi, OpenCode: repositórios no GitHub, lidos em 17/12/2026
